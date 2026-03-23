@@ -1,0 +1,41 @@
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 400px);
+    justify-items: center;
+    align-items: center;
+}
+
+.svg1{
+    width: 100px;
+}
+
+.svg2{
+    width: 100px;
+    height: 100px;
+    background: url(../img/balloon-fill.svg);
+    background-size: cover;    /*картинка занимает всю площадь*/
+}
+
+.svg3{
+    width: 100px;
+    height: 100px;
+    fill: rgb(135, 216, 189); /*заливка*/
+    stroke: rgb(36, 75, 75); /*цвет контура картинки*/
+    stroke-width: 0.5px;
+    transform-origin: left top;
+    transform: rotate(45deg);
+}
+
+.svg4{
+    font-size: 100px;
+    color: blueviolet;
+}
+
+.svg5::after{
+    content: "\F5E3";
+    font-family: "bootstrap-icons";
+    margin-left: 10px;
+}

@@ -1,0 +1,250 @@
+.btn1{
+    margin: 50px;
+    padding: 10px 15px;
+    background: darkblue;
+    color: white;
+    border: 2px solid rgb(133, 167, 240);
+    border-radius: 10px;
+    
+    transition: 4s all ease-in-out;
+
+}
+
+.btn1:hover,
+.btn1:focus{
+    border-color: darkblue;
+    color: darkblue;
+    background: white;
+    /*transition: 1s all ease-in-out;*/
+}
+
+.btn1:focus{
+    outline: red 1px dotted;
+    outline-offset: 10px;
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.link1{
+    text-decoration: none;
+    color: orangered;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.link1::after{
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    background: orangered;
+    width: 100%;
+    height: 100%;
+    transform-origin: center bottom;
+    transform: scale(0);
+    transition: 0.5s transform ease-in-out;
+   
+}
+
+.link1:hover::after,
+.link1:focus::after{
+    transform: scale(1);
+}
+
+.link1:hover,
+.link1:focus{
+    color: rgb(255, 255, 255);
+}
+
+.btn2{
+    width: 120px;
+    height: 30px;
+    transition: all 0.5s;
+}
+
+.btn3{
+    width: 150px;
+    height: 30px;
+    transition: all 0.5s;
+    border: none;
+    /* outline: 1px solid red; */
+    box-shadow: blue 0 0 0 1px;
+}
+
+.btn2:hover{
+    /* width: 150px;
+    height: 50px;
+    font-size: 24px; */
+    border-width: 4px;
+}
+
+.btn3:hover{
+    /* transform: scale(1.5); */
+    /* outline-width: 4px; */
+    box-shadow: blue 0 0 0 4px;
+}
+
+/*--------------------------------------------------------------*/
+
+.buttons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;align-items: center;
+    width: 100px;
+    margin: 20px;
+    gap: 20px;
+    
+}
+
+.btn4{
+    padding: 10px 15px;
+    background: rgb(96, 96, 199);
+    color: white;
+    border: 2px solid rgb(133, 167, 240);
+    border-radius: 20px;
+    transition: 0.4s all ;
+}
+
+.btn4:hover,
+.btn4:focus{
+   box-shadow: rgb(133, 167, 240) 0 0 0 3px;
+}
+
+.btn5{
+    padding: 10px 15px;
+    background: rgb(50, 146, 141);
+    color: white;
+    border: 2px solid rgb(128, 234, 238);
+    border-radius: 20px;
+    transition: 0.4s all ;
+}
+
+.btn5:hover,
+.btn5:focus{
+   background: white;
+   color:  rgb(50, 146, 141);
+   border: 2px solid rgb(50, 146, 141);
+}
+
+.btn6{
+    padding: 10px 15px;
+    background: white;
+    color: black;
+    border: 2px solid gray;
+    transition: 0.4s all ;
+}
+
+.btn6:hover,
+.btn6:focus{
+   background: black;
+   color:  white;
+   border: 2px solid black;
+   border-radius: 15px;
+}
+
+/*-------НАЧАЛО-------ПРОПУСКАЕМ---------------------*/
+
+.btn7{
+    padding: 10px 15px;
+    background: rgb(50, 173, 245);
+    color: white;
+    border: none;
+}
+/*-----КОНЕЦ---------ПРОПУСКАЕМ---------------------*/
+
+.btn8{
+    padding: 10px 15px;
+    background: none;
+    color: blueviolet;
+    border: none;
+    border-top: 1px solid blueviolet;
+    border-bottom: 1px solid blueviolet;
+    transition: 0.4s background;
+    position: relative;
+}
+
+
+.btn8::after{
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    background: plum;
+    width: 100%;
+    height: 100%;
+    transform-origin: center ;
+    transform: scaleY(0);
+    transition: 0.4s ;
+   
+}
+
+.btn8:hover::after,
+.btn8:focus::after{
+    transform: scaleY(1);
+    background: plum;
+}
+
+.btn9{
+    padding: 10px 15px;
+    background: white;
+    color: gray;
+    border: 2px solid gray;
+    border-radius: 7px;
+}
+
+.btn9::after{
+    content: url(../img/arrow-right.svg);
+    display: block;
+    position: absolute;
+    transform-origin: right center;
+    transform: scale(0);
+    transition: 0.4s ;
+   
+}
+
+.btn9:hover::after,
+.btn9:focus::after{
+    transform: scale(1);
+}
+
+.btn10{
+    padding: 10px 15px;
+    background: none;
+    color: black;
+    border: none;
+    border-bottom: 2px solid orangered;
+    position: relative;
+}
+
+.btn10::after{
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    background: orangered;
+    width: 100%;
+    height: 100%;
+    transform-origin: bottom center;
+    transform: scaleY(0);
+    transition: 0.5s transform ease-in-out;
+}
+
+.btn10:hover::after,
+.btn10:focus::after{
+    transform: scaleY(1);
+}
+
+.btn10:hover,
+.btn10:focus{
+    color: white;
+}
